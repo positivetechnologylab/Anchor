@@ -1,0 +1,1705 @@
+Circuit Name: qaoa_n6
+Number of qubits: 6
+Running experiment 1...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.29452371548981005
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.21006249999999993
+HTVD Time: 1.0123214721679688
+CT Mapping Generation Time: 40.69195318222046
+Linear Prgrammer Time: 23.39028573036194
+------------------- Expected CTTVD: 0.2643041162347166
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.11743749999999999
+CT Time: 64.79002737998962
+------------------- Expected RMTVD: 0.35013012573554475
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.16503125000000002
+RM Time: 0.6330604553222656
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13131249999999997
+ED Time: 0.6330604553222656
+
+
+Running experiment 2...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.2949655701052231
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.18399999999999997
+HTVD Time: 0.9246504306793213
+CT Mapping Generation Time: 39.252394914627075
+Linear Prgrammer Time: 23.63079333305359
+------------------- Expected CTTVD: 0.2554352353264016
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.1408125
+CT Time: 64.3506555557251
+------------------- Expected RMTVD: 0.3226539873827916
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.16853124999999997
+RM Time: 0.6268455982208252
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.14721874999999995
+ED Time: 0.6268455982208252
+
+
+Running experiment 3...
+Chosen backend: ibmq_mumbai
+------------------- Expected HTVD: 0.2283163715547093
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09140625000000006
+HTVD Time: 0.828061580657959
+CT Mapping Generation Time: 40.7389554977417
+Linear Prgrammer Time: 23.624815225601196
+------------------- Expected CTTVD: 0.24945575356294067
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.10787500000000004
+CT Time: 65.61937999725342
+------------------- Expected RMTVD: 0.2721502583071521
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.12549999999999997
+RM Time: 0.5175492763519287
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.17446874999999992
+ED Time: 0.5175492763519287
+
+
+Running experiment 4...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.2680665517225333
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.12496875000000005
+HTVD Time: 0.9404885768890381
+CT Mapping Generation Time: 39.013646364212036
+Linear Prgrammer Time: 23.59078359603882
+------------------- Expected CTTVD: 0.2417744447438693
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.14612500000000003
+CT Time: 64.08292984962463
+------------------- Expected RMTVD: 0.3566156989261496
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.27321875
+RM Time: 0.6220488548278809
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.12615624999999997
+ED Time: 0.6220488548278809
+
+
+Running experiment 5...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.22387830922687244
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09853125
+HTVD Time: 0.9024288654327393
+CT Mapping Generation Time: 38.31687092781067
+Linear Prgrammer Time: 23.685521602630615
+------------------- Expected CTTVD: 0.23662828745317913
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09928124999999997
+CT Time: 63.373430013656616
+------------------- Expected RMTVD: 0.3299384438006949
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.11934375
+RM Time: 0.6016135215759277
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.10237499999999998
+ED Time: 0.6016135215759277
+
+
+Running experiment 6...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.37592299350336233
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.18724999999999997
+HTVD Time: 0.8872933387756348
+CT Mapping Generation Time: 39.33030891418457
+Linear Prgrammer Time: 23.87845206260681
+------------------- Expected CTTVD: 0.25353959061362574
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.18949999999999997
+CT Time: 63.85150694847107
+------------------- Expected RMTVD: 0.3691743644377566
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.16334375000000004
+RM Time: 1.3027026653289795
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.099
+ED Time: 1.3027026653289795
+
+
+Running experiment 7...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.37592299350336233
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.18399999999999997
+HTVD Time: 0.8821315765380859
+CT Mapping Generation Time: 37.730541706085205
+Linear Prgrammer Time: 23.772128105163574
+------------------- Expected CTTVD: 0.24062134556361947
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.10253124999999999
+CT Time: 61.86202836036682
+------------------- Expected RMTVD: 0.3229013366307691
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.25234375000000003
+RM Time: 0.5592107772827148
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.17465625000000004
+ED Time: 0.5592107772827148
+
+
+Running experiment 8...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.2986959548830415
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.18237499999999998
+HTVD Time: 0.9252896308898926
+CT Mapping Generation Time: 39.17212772369385
+Linear Prgrammer Time: 23.500055074691772
+------------------- Expected CTTVD: 0.2560181153611523
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.11956249999999997
+CT Time: 63.381869077682495
+------------------- Expected RMTVD: 0.20124080544719722
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.14559375000000002
+RM Time: 0.621159553527832
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.15671875000000002
+ED Time: 0.621159553527832
+
+
+Running experiment 9...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.3548657022398632
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.21465624999999997
+HTVD Time: 0.9123213291168213
+CT Mapping Generation Time: 40.93155908584595
+Linear Prgrammer Time: 23.733912467956543
+------------------- Expected CTTVD: 0.2535395906136257
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09656249999999998
+CT Time: 65.32403230667114
+------------------- Expected RMTVD: 0.3565653400193796
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.14187500000000003
+RM Time: 0.6107468605041504
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.15265624999999997
+ED Time: 0.6107468605041504
+
+
+Running experiment 10...
+Chosen backend: ibmq_mumbai
+------------------- Expected HTVD: 0.29394350235312516
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.10378125000000002
+HTVD Time: 1.5082435607910156
+CT Mapping Generation Time: 43.06131386756897
+Linear Prgrammer Time: 23.679014921188354
+------------------- Expected CTTVD: 0.2365541851245473
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.13140624999999997
+CT Time: 67.23345279693604
+------------------- Expected RMTVD: 0.2619437365778133
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.13575
+RM Time: 0.514312744140625
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13309375
+ED Time: 0.514312744140625
+
+
+Running experiment 11...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.2579895876796656
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09296875000000002
+HTVD Time: 0.8971312046051025
+CT Mapping Generation Time: 42.0196270942688
+Linear Prgrammer Time: 23.75421404838562
+------------------- Expected CTTVD: 0.25784453895541565
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09949999999999999
+CT Time: 66.14121723175049
+------------------- Expected RMTVD: 0.32379927099371714
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.27537500000000004
+RM Time: 0.6173655986785889
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.15256250000000005
+ED Time: 0.6173655986785889
+
+
+Running experiment 12...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.2579895876796656
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09328124999999994
+HTVD Time: 0.9532511234283447
+CT Mapping Generation Time: 42.97356152534485
+Linear Prgrammer Time: 23.8327579498291
+------------------- Expected CTTVD: 0.25665063082536266
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.2583750000000001
+CT Time: 67.16790890693665
+------------------- Expected RMTVD: 0.22548239265312556
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.24971875
+RM Time: 0.6305830478668213
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13424999999999998
+ED Time: 0.6305830478668213
+
+
+Running experiment 13...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.2909147126622734
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.12484374999999998
+HTVD Time: 0.9161081314086914
+CT Mapping Generation Time: 37.47411775588989
+Linear Prgrammer Time: 23.635449171066284
+------------------- Expected CTTVD: 0.2366696896396315
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.14106250000000004
+CT Time: 62.55763530731201
+------------------- Expected RMTVD: 0.3326658075186591
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.17103124999999997
+RM Time: 0.6015856266021729
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.135125
+ED Time: 0.6015856266021729
+
+
+Running experiment 14...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.2773604698415621
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09684374999999999
+HTVD Time: 0.8972835540771484
+CT Mapping Generation Time: 39.27287554740906
+Linear Prgrammer Time: 23.727261543273926
+------------------- Expected CTTVD: 0.256074986519762
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.07993749999999997
+CT Time: 63.35772752761841
+------------------- Expected RMTVD: 0.34062591882549076
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.26418749999999996
+RM Time: 1.367391586303711
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.09206249999999999
+ED Time: 1.367391586303711
+
+
+Running experiment 15...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.26327644294684727
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.21009374999999997
+HTVD Time: 1.5431649684906006
+CT Mapping Generation Time: 37.21277117729187
+Linear Prgrammer Time: 23.764063119888306
+------------------- Expected CTTVD: 0.25353959061362574
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.14056249999999998
+CT Time: 61.59687638282776
+------------------- Expected RMTVD: 0.3330131267720604
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.27484375
+RM Time: 0.6082777976989746
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13578125000000002
+ED Time: 0.6082777976989746
+
+
+Running experiment 16...
+Chosen backend: ibmq_mumbai
+------------------- Expected HTVD: 0.17989084537394975
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.08721875000000001
+HTVD Time: 0.8217346668243408
+CT Mapping Generation Time: 38.436577558517456
+Linear Prgrammer Time: 23.709890365600586
+------------------- Expected CTTVD: 0.24602096812058666
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.10581249999999999
+CT Time: 62.67318058013916
+------------------- Expected RMTVD: 0.3249389277840148
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.11921874999999994
+RM Time: 0.5227644443511963
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.14437500000000003
+ED Time: 0.5227644443511963
+
+
+Running experiment 17...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.2613610710302751
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.093875
+HTVD Time: 0.9058558940887451
+CT Mapping Generation Time: 40.89045548439026
+Linear Prgrammer Time: 23.41133689880371
+------------------- Expected CTTVD: 0.25543523532640156
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.14825
+CT Time: 64.93790125846863
+------------------- Expected RMTVD: 0.3822282625880641
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.229875
+RM Time: 0.6218602657318115
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.10306250000000003
+ED Time: 0.6218602657318115
+
+
+Running experiment 18...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.35355473026589707
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.19025
+HTVD Time: 0.8898460865020752
+CT Mapping Generation Time: 41.06367230415344
+Linear Prgrammer Time: 23.379892349243164
+------------------- Expected CTTVD: 0.23891972697579278
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.18978125000000007
+CT Time: 64.80325031280518
+------------------- Expected RMTVD: 0.2986745918954235
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.1699375
+RM Time: 0.5748450756072998
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.14615625000000004
+ED Time: 0.5748450756072998
+
+
+Running experiment 19...
+Chosen backend: ibmq_mumbai
+------------------- Expected HTVD: 0.19701134531034573
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.08968750000000002
+HTVD Time: 0.7947413921356201
+CT Mapping Generation Time: 38.458739042282104
+Linear Prgrammer Time: 24.552406549453735
+------------------- Expected CTTVD: 0.24170915961568235
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09425000000000003
+CT Time: 64.36199760437012
+------------------- Expected RMTVD: 0.3336613756341618
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.26056250000000003
+RM Time: 0.5175330638885498
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.11459375
+ED Time: 0.5175330638885498
+
+
+Running experiment 20...
+Chosen backend: ibmq_mumbai
+------------------- Expected HTVD: 0.2283163715547093
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09353125000000001
+HTVD Time: 0.7906379699707031
+CT Mapping Generation Time: 41.20656156539917
+Linear Prgrammer Time: 23.91190767288208
+------------------- Expected CTTVD: 0.2399748406578712
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09731250000000005
+CT Time: 66.36141324043274
+------------------- Expected RMTVD: 0.2787524705532955
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.14118750000000005
+RM Time: 0.5410807132720947
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.17915625
+ED Time: 0.5410807132720947
+
+
+Running experiment 21...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.26035450771037766
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09571874999999999
+HTVD Time: 0.9046053886413574
+CT Mapping Generation Time: 36.98539662361145
+Linear Prgrammer Time: 23.514067888259888
+------------------- Expected CTTVD: 0.2624396654507049
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09437500000000001
+CT Time: 60.867684841156006
+------------------- Expected RMTVD: 0.23118690266440076
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.22221875
+RM Time: 0.5920956134796143
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.09771875000000005
+ED Time: 0.5920956134796143
+
+
+Running experiment 22...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.22619328994214744
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09159375
+HTVD Time: 1.6391685009002686
+CT Mapping Generation Time: 40.95716404914856
+Linear Prgrammer Time: 23.653505086898804
+------------------- Expected CTTVD: 0.2507300751184724
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.10262500000000001
+CT Time: 65.27447628974915
+------------------- Expected RMTVD: 0.28410769462345903
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.23468749999999994
+RM Time: 0.6093499660491943
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.14790625
+ED Time: 0.6093499660491943
+
+
+Running experiment 23...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.33824061164257124
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.2734062500000001
+HTVD Time: 0.9236602783203125
+CT Mapping Generation Time: 43.2055447101593
+Linear Prgrammer Time: 23.51102304458618
+------------------- Expected CTTVD: 0.26035450771037766
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.0959375
+CT Time: 67.0941653251648
+------------------- Expected RMTVD: 0.23808925139515363
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.16084374999999995
+RM Time: 0.599926233291626
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.15615624999999997
+ED Time: 0.599926233291626
+
+
+Running experiment 24...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.23289514854217055
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.10840625
+HTVD Time: 0.8982086181640625
+CT Mapping Generation Time: 41.736980676651
+Linear Prgrammer Time: 23.97888994216919
+------------------- Expected CTTVD: 0.23823895600358366
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.07900000000000001
+CT Time: 66.3725163936615
+------------------- Expected RMTVD: 0.21817033415586778
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.09912500000000003
+RM Time: 0.6185891628265381
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.14775000000000002
+ED Time: 0.6185891628265381
+
+
+Running experiment 25...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.22619328994214744
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09250000000000003
+HTVD Time: 0.9228787422180176
+CT Mapping Generation Time: 37.00480937957764
+Linear Prgrammer Time: 23.394322156906128
+------------------- Expected CTTVD: 0.25116651888592234
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.10309375000000003
+CT Time: 61.09863328933716
+------------------- Expected RMTVD: 0.28334154180702453
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.2663750000000001
+RM Time: 0.615776538848877
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.18375
+ED Time: 0.615776538848877
+
+
+Running experiment 26...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.37592299350336233
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.18965625000000003
+HTVD Time: 0.9300346374511719
+CT Mapping Generation Time: 38.88730072975159
+CT Mapping Generation Time: 44.36992144584656
+Linear Prgrammer Time: 23.811673641204834
+------------------- Expected CTTVD: 0.2216616923038341
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.10450000000000001
+CT Time: 131.2536940574646
+------------------- Expected RMTVD: 0.3960068640294058
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.24953125
+RM Time: 1.4236464500427246
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.11834374999999997
+ED Time: 1.4236464500427246
+
+
+Running experiment 27...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.2523005856790552
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.0850625
+HTVD Time: 1.6141629219055176
+CT Mapping Generation Time: 36.382164478302
+Linear Prgrammer Time: 23.43672275543213
+------------------- Expected CTTVD: 0.241863849198855
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.11256249999999998
+CT Time: 60.52136540412903
+------------------- Expected RMTVD: 0.3326658075186591
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.17793749999999997
+RM Time: 0.6365604400634766
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13643750000000004
+ED Time: 0.6365604400634766
+
+
+Running experiment 28...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.2909147126622734
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.12340625
+HTVD Time: 0.9619412422180176
+CT Mapping Generation Time: 43.29138970375061
+Linear Prgrammer Time: 23.67752242088318
+------------------- Expected CTTVD: 0.25410953547065607
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09584374999999998
+CT Time: 67.64493608474731
+------------------- Expected RMTVD: 0.19722297791117666
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.11793750000000003
+RM Time: 0.670048713684082
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.16578125000000005
+ED Time: 0.670048713684082
+
+
+Running experiment 29...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.23289514854217055
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.11268750000000004
+HTVD Time: 0.9212925434112549
+CT Mapping Generation Time: 40.817105770111084
+Linear Prgrammer Time: 23.368110418319702
+------------------- Expected CTTVD: 0.25116651888592234
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.07753125
+CT Time: 64.84071922302246
+------------------- Expected RMTVD: 0.24253001967160637
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.103375
+RM Time: 0.6028587818145752
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.10809374999999999
+ED Time: 0.6028587818145752
+
+
+Running experiment 30...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.11453475724230086
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.06359375
+HTVD Time: 0.9355640411376953
+CT Mapping Generation Time: 40.34258055686951
+Linear Prgrammer Time: 23.53580403327942
+------------------- Expected CTTVD: 0.24490593977185654
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.1225
+CT Time: 64.57069540023804
+------------------- Expected RMTVD: 0.12818811049690518
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.09021874999999999
+RM Time: 0.611220121383667
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.15453125
+ED Time: 0.611220121383667
+
+
+Running experiment 31...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.3161517328568251
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.21699999999999997
+HTVD Time: 0.8936953544616699
+CT Mapping Generation Time: 41.15542244911194
+Linear Prgrammer Time: 25.991002559661865
+------------------- Expected CTTVD: 0.24135624556009655
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.1994062500000001
+CT Time: 67.78427362442017
+------------------- Expected RMTVD: 0.275136611333137
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.22034375
+RM Time: 0.6224117279052734
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.19512500000000005
+ED Time: 0.6224117279052734
+
+
+Running experiment 32...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.2949655701052231
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.18559375000000003
+HTVD Time: 0.9530215263366699
+CT Mapping Generation Time: 44.10944080352783
+Linear Prgrammer Time: 26.447985410690308
+------------------- Expected CTTVD: 0.24170915961568232
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.07656249999999999
+CT Time: 71.28174829483032
+------------------- Expected RMTVD: 0.2380201783492698
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.11371874999999998
+RM Time: 0.6763508319854736
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.15053125
+ED Time: 0.6763508319854736
+
+
+Running experiment 33...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.2018838041811723
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.10621875
+HTVD Time: 0.9485185146331787
+CT Mapping Generation Time: 43.201130867004395
+Linear Prgrammer Time: 25.34366750717163
+------------------- Expected CTTVD: 0.23645777349579172
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09528124999999998
+CT Time: 70.09437823295593
+------------------- Expected RMTVD: 0.3123062250675624
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.21843750000000006
+RM Time: 0.6317381858825684
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.14299999999999996
+ED Time: 0.6317381858825684
+
+
+Running experiment 34...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.2519503110985701
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.10815625
+HTVD Time: 0.9009041786193848
+CT Mapping Generation Time: 43.02242684364319
+Linear Prgrammer Time: 24.972916841506958
+------------------- Expected CTTVD: 0.25984125292149
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.115375
+CT Time: 69.51404023170471
+------------------- Expected RMTVD: 0.327718736636757
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.20340624999999993
+RM Time: 0.6455752849578857
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.11496875
+ED Time: 0.6455752849578857
+
+
+Running experiment 35...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.37592299350336233
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.18456249999999996
+HTVD Time: 0.949793815612793
+CT Mapping Generation Time: 39.632041692733765
+Linear Prgrammer Time: 24.889426946640015
+------------------- Expected CTTVD: 0.24428248769084351
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.19521875000000005
+CT Time: 65.95488333702087
+------------------- Expected RMTVD: 0.275136611333137
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.2176250000000001
+RM Time: 0.6189384460449219
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.11490624999999996
+ED Time: 0.6189384460449219
+
+
+Running experiment 36...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.2579895876796656
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09421875
+HTVD Time: 0.9668779373168945
+CT Mapping Generation Time: 41.13767051696777
+Linear Prgrammer Time: 25.220099687576294
+------------------- Expected CTTVD: 0.25622948994890055
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.15478125000000004
+CT Time: 66.74900484085083
+------------------- Expected RMTVD: 0.23133184319453337
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.18184374999999997
+RM Time: 0.6686067581176758
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13034375
+ED Time: 0.6686067581176758
+
+
+Running experiment 37...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.3124571290767826
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.08453124999999999
+HTVD Time: 0.9422953128814697
+CT Mapping Generation Time: 42.24597477912903
+Linear Prgrammer Time: 24.933716535568237
+------------------- Expected CTTVD: 0.2520012130998665
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09912499999999999
+CT Time: 67.57469415664673
+------------------- Expected RMTVD: 0.3045377474963442
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.10796874999999999
+RM Time: 0.6367688179016113
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.1843125
+ED Time: 0.6367688179016113
+
+
+Running experiment 38...
+Chosen backend: ibmq_mumbai
+------------------- Expected HTVD: 0.2283163715547093
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09549999999999999
+HTVD Time: 0.8598966598510742
+CT Mapping Generation Time: 38.831462383270264
+Linear Prgrammer Time: 25.32512092590332
+------------------- Expected CTTVD: 0.23997484065787122
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.14443749999999997
+CT Time: 64.71011352539062
+------------------- Expected RMTVD: 0.2824535115716073
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.11990625000000002
+RM Time: 1.3247780799865723
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.14278125
+ED Time: 1.3247780799865723
+
+
+Running experiment 39...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.22835729904693014
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.07471875
+HTVD Time: 1.7219622135162354
+CT Mapping Generation Time: 45.19102144241333
+Linear Prgrammer Time: 25.578000783920288
+------------------- Expected CTTVD: 0.25777674030730463
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.18553124999999995
+CT Time: 71.44809865951538
+------------------- Expected RMTVD: 0.2692918710053493
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.10446874999999997
+RM Time: 1.466536521911621
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.11565625000000002
+ED Time: 1.466536521911621
+
+
+Running experiment 40...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.2624396654507049
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09650000000000002
+HTVD Time: 0.9708352088928223
+CT Mapping Generation Time: 41.72910761833191
+Linear Prgrammer Time: 24.788381099700928
+------------------- Expected CTTVD: 0.2365541851245473
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.11825000000000004
+CT Time: 67.18577814102173
+------------------- Expected RMTVD: 0.349053008278563
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.1215625
+RM Time: 0.6151654720306396
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.21228125000000006
+ED Time: 0.6151654720306396
+
+
+Running experiment 41...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.2435504058283665
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09328124999999998
+HTVD Time: 1.7157821655273438
+CT Mapping Generation Time: 40.819541215896606
+Linear Prgrammer Time: 24.70434021949768
+------------------- Expected CTTVD: 0.2365541851245473
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.14037500000000003
+CT Time: 66.26062560081482
+------------------- Expected RMTVD: 0.3326658075186591
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.17431250000000004
+RM Time: 0.6445198059082031
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.17137499999999997
+ED Time: 0.6445198059082031
+
+
+Running experiment 42...
+Chosen backend: ibmq_mumbai
+------------------- Expected HTVD: 0.20107207954260628
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09162500000000001
+HTVD Time: 1.960608720779419
+CT Mapping Generation Time: 41.265772342681885
+Linear Prgrammer Time: 24.948726177215576
+------------------- Expected CTTVD: 0.2365541851245473
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.21125
+CT Time: 66.7233259677887
+------------------- Expected RMTVD: 0.2655934320130436
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.12790625000000003
+RM Time: 0.5304744243621826
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.11903125
+ED Time: 0.5304744243621826
+
+
+Running experiment 43...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.34054809317872137
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.21493749999999998
+HTVD Time: 0.9299814701080322
+CT Mapping Generation Time: 44.79974961280823
+Linear Prgrammer Time: 25.571730852127075
+------------------- Expected CTTVD: 0.2365541851245473
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.15159374999999997
+CT Time: 71.0623631477356
+------------------- Expected RMTVD: 0.3470332026556687
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.2765625000000001
+RM Time: 0.602668285369873
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.160375
+ED Time: 0.602668285369873
+
+
+Running experiment 44...
+Chosen backend: ibmq_mumbai
+------------------- Expected HTVD: 0.23893400680775245
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.272125
+HTVD Time: 0.9466464519500732
+CT Mapping Generation Time: 42.54769325256348
+Linear Prgrammer Time: 25.112813472747803
+------------------- Expected CTTVD: 0.23724045437458946
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.10065625000000003
+CT Time: 68.17056179046631
+------------------- Expected RMTVD: 0.28824826794926683
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.12318749999999999
+RM Time: 0.6094663143157959
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.11084374999999999
+ED Time: 0.6094663143157959
+
+
+Running experiment 45...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.33824061164257124
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.2745937500000001
+HTVD Time: 0.9852888584136963
+CT Mapping Generation Time: 42.71384143829346
+Linear Prgrammer Time: 25.128380060195923
+------------------- Expected CTTVD: 0.25367818407478154
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.1384375
+CT Time: 68.23936295509338
+------------------- Expected RMTVD: 0.3283402416779726
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.11221874999999999
+RM Time: 1.3850345611572266
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13218750000000004
+ED Time: 1.3850345611572266
+
+
+Running experiment 46...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.28620793978738285
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09603124999999997
+HTVD Time: 0.9890022277832031
+CT Mapping Generation Time: 44.085981130599976
+Linear Prgrammer Time: 25.11072874069214
+------------------- Expected CTTVD: 0.256074986519762
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.080375
+CT Time: 69.60227394104004
+------------------- Expected RMTVD: 0.23923114240979493
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.126625
+RM Time: 0.6172244548797607
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13681250000000003
+ED Time: 0.6172244548797607
+
+
+Running experiment 47...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.3261623700693568
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.27915625000000005
+HTVD Time: 0.9516181945800781
+CT Mapping Generation Time: 41.677902936935425
+Linear Prgrammer Time: 24.670571327209473
+------------------- Expected CTTVD: 0.25857829651476383
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.10303125
+CT Time: 66.74309349060059
+------------------- Expected RMTVD: 0.27711184022912905
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.10837499999999999
+RM Time: 0.6076364517211914
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.14228124999999997
+ED Time: 0.6076364517211914
+
+
+Running experiment 48...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.22039186147397546
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.10790625000000001
+HTVD Time: 1.0103881359100342
+CT Mapping Generation Time: 42.00043845176697
+Linear Prgrammer Time: 24.89184880256653
+------------------- Expected CTTVD: 0.2365541851245473
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.14753125
+CT Time: 68.52494645118713
+------------------- Expected RMTVD: 0.12818811049690518
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.08268750000000002
+RM Time: 0.6525166034698486
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.11550000000000003
+ED Time: 0.6525166034698486
+
+
+Running experiment 49...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.2404010182391273
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.10212500000000001
+HTVD Time: 0.929682731628418
+CT Mapping Generation Time: 43.25219988822937
+Linear Prgrammer Time: 25.718446731567383
+------------------- Expected CTTVD: 0.2494557535629407
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.12478125000000002
+CT Time: 70.51619219779968
+------------------- Expected RMTVD: 0.25971069715749123
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.10896874999999998
+RM Time: 0.697113037109375
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.16209374999999998
+ED Time: 0.697113037109375
+
+
+Running experiment 50...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.25200242365676084
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.21190625
+HTVD Time: 0.9370613098144531
+CT Mapping Generation Time: 44.63312745094299
+Linear Prgrammer Time: 24.845322847366333
+------------------- Expected CTTVD: 0.25777674030730463
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.20275000000000004
+CT Time: 70.89480233192444
+------------------- Expected RMTVD: 0.275136611333137
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.21687500000000004
+RM Time: 0.687854528427124
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13728125000000005
+ED Time: 0.687854528427124
+
+
+Running experiment 51...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.23891972697579278
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.18953125000000007
+HTVD Time: 1.1124622821807861
+CT Mapping Generation Time: 43.49418592453003
+Linear Prgrammer Time: 24.741385459899902
+------------------- Expected CTTVD: 0.24170915961568232
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.11240624999999999
+CT Time: 69.87293434143066
+------------------- Expected RMTVD: 0.3891923598515281
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.25187499999999996
+RM Time: 0.6226150989532471
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.12028124999999999
+ED Time: 0.6226150989532471
+
+
+Running experiment 52...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.12826806377637467
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.08843749999999997
+HTVD Time: 0.9827709197998047
+CT Mapping Generation Time: 44.13557982444763
+Linear Prgrammer Time: 24.443387031555176
+------------------- Expected CTTVD: 0.25543523532640167
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.167375
+CT Time: 69.30299115180969
+------------------- Expected RMTVD: 0.2369122304793534
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.15109374999999997
+RM Time: 1.4408960342407227
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.2413124999999999
+ED Time: 1.4408960342407227
+
+
+Running experiment 53...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.3425497005208255
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.2170625
+HTVD Time: 0.9633665084838867
+CT Mapping Generation Time: 40.42158007621765
+Linear Prgrammer Time: 24.91492486000061
+------------------- Expected CTTVD: 0.24062134556361947
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09850000000000003
+CT Time: 65.73561954498291
+------------------- Expected RMTVD: 0.322164056103984
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.11796875000000002
+RM Time: 1.4785761833190918
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.14149999999999996
+ED Time: 1.4785761833190918
+
+
+Running experiment 54...
+Chosen backend: ibmq_mumbai
+------------------- Expected HTVD: 0.18069184165473356
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.07062500000000001
+HTVD Time: 1.5762767791748047
+CT Mapping Generation Time: 38.37745666503906
+Linear Prgrammer Time: 25.371726751327515
+------------------- Expected CTTVD: 0.24186384919885495
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.2646249999999999
+CT Time: 64.4337568283081
+------------------- Expected RMTVD: 0.2415928672274777
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.1228125
+RM Time: 0.5589547157287598
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.11403125
+ED Time: 0.5589547157287598
+
+
+Running experiment 55...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.256074986519762
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.0871875
+HTVD Time: 1.167799472808838
+CT Mapping Generation Time: 42.66030669212341
+Linear Prgrammer Time: 25.43265128135681
+------------------- Expected CTTVD: 0.26035450771037766
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09124999999999997
+CT Time: 69.42787146568298
+------------------- Expected RMTVD: 0.33591131354768267
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.27271874999999995
+RM Time: 0.6229310035705566
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13056249999999997
+ED Time: 0.6229310035705566
+
+
+Running experiment 56...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.2519503110985701
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.11253124999999997
+HTVD Time: 0.9239614009857178
+CT Mapping Generation Time: 43.44253325462341
+Linear Prgrammer Time: 25.550222396850586
+------------------- Expected CTTVD: 0.2554352353264016
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.19828125000000005
+CT Time: 69.6389045715332
+------------------- Expected RMTVD: 0.30395261026416615
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.12593749999999998
+RM Time: 1.416670560836792
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.1068125
+ED Time: 1.416670560836792
+
+
+Running experiment 57...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.2680665517225333
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.12434375000000003
+HTVD Time: 1.7850816249847412
+CT Mapping Generation Time: 41.30400609970093
+Linear Prgrammer Time: 24.575788497924805
+------------------- Expected CTTVD: 0.23823895600358364
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.11734374999999998
+CT Time: 66.6091377735138
+------------------- Expected RMTVD: 0.19661256499034827
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.09946874999999997
+RM Time: 1.3947796821594238
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13731250000000003
+ED Time: 1.3947796821594238
+
+
+Running experiment 58...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.2949655701052231
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.18475000000000003
+HTVD Time: 1.7653777599334717
+CT Mapping Generation Time: 40.734365463256836
+Linear Prgrammer Time: 24.93930673599243
+------------------- Expected CTTVD: 0.23703220595638316
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.14925
+CT Time: 66.42487955093384
+------------------- Expected RMTVD: 0.2380201783492698
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.11693749999999997
+RM Time: 0.8312532901763916
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.16028124999999996
+ED Time: 0.8312532901763916
+
+
+Running experiment 59...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.26035450771037766
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09537500000000004
+HTVD Time: 1.8433895111083984
+CT Mapping Generation Time: 42.95866799354553
+Linear Prgrammer Time: 25.141740798950195
+------------------- Expected CTTVD: 0.2532373758696571
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.2193125
+CT Time: 68.49904990196228
+------------------- Expected RMTVD: 0.3384514681650691
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.13834375
+RM Time: 0.6214640140533447
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.11959375000000001
+ED Time: 0.6214640140533447
+
+
+Running experiment 60...
+Chosen backend: ibmq_mumbai
+------------------- Expected HTVD: 0.23893400680775245
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.27490625
+HTVD Time: 0.8632416725158691
+CT Mapping Generation Time: 39.61629796028137
+Linear Prgrammer Time: 25.77481746673584
+------------------- Expected CTTVD: 0.24950615158402625
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.10281250000000004
+CT Time: 66.74589371681213
+------------------- Expected RMTVD: 0.26893505971254617
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.13225
+RM Time: 0.5597841739654541
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.1464375
+ED Time: 0.5597841739654541
+
+
+Running experiment 61...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.2893238241899933
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09096875000000004
+HTVD Time: 1.038285493850708
+CT Mapping Generation Time: 41.40130805969238
+Linear Prgrammer Time: 25.68557643890381
+------------------- Expected CTTVD: 0.24950735015520875
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.11759374999999996
+CT Time: 67.74394822120667
+------------------- Expected RMTVD: 0.28555638640774794
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.15359374999999992
+RM Time: 1.4577877521514893
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13778125
+ED Time: 1.4577877521514893
+
+
+Running experiment 62...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.2018838041811723
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.10706249999999999
+HTVD Time: 1.7120182514190674
+CT Mapping Generation Time: 41.35524654388428
+Linear Prgrammer Time: 25.539601802825928
+------------------- Expected CTTVD: 0.2554352353264016
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.096625
+CT Time: 67.56994318962097
+------------------- Expected RMTVD: 0.38241178204336534
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.14618750000000003
+RM Time: 0.6916124820709229
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.14853125
+ED Time: 0.6916124820709229
+
+
+Running experiment 63...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.3261623700693568
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.27771875000000007
+HTVD Time: 0.9683823585510254
+CT Mapping Generation Time: 41.23322892189026
+Linear Prgrammer Time: 25.08668875694275
+------------------- Expected CTTVD: 0.26035450771037766
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09209374999999999
+CT Time: 66.72466039657593
+------------------- Expected RMTVD: 0.27711184022912905
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.1085625
+RM Time: 0.6328215599060059
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.10640625000000004
+ED Time: 0.6328215599060059
+
+
+Running experiment 64...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.2018838041811723
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.10590625
+HTVD Time: 0.9660050868988037
+CT Mapping Generation Time: 42.92774963378906
+Linear Prgrammer Time: 24.79063844680786
+------------------- Expected CTTVD: 0.24186384919885495
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.0961875
+CT Time: 68.389573097229
+------------------- Expected RMTVD: 0.2875210577425911
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.1250625
+RM Time: 0.6215064525604248
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.12481249999999999
+ED Time: 0.6215064525604248
+
+
+Running experiment 65...
+Chosen backend: ibmq_mumbai
+------------------- Expected HTVD: 0.2283163715547093
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.0950625
+HTVD Time: 0.9362297058105469
+CT Mapping Generation Time: 42.84310817718506
+Linear Prgrammer Time: 25.066673040390015
+------------------- Expected CTTVD: 0.23823895600358364
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09331249999999999
+CT Time: 69.23840999603271
+------------------- Expected RMTVD: 0.3277733329911885
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.1256875
+RM Time: 0.5359764099121094
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.12184375000000003
+ED Time: 0.5359764099121094
+
+
+Running experiment 66...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.3319543331916063
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.2708750000000001
+HTVD Time: 0.9424362182617188
+CT Mapping Generation Time: 43.35737466812134
+Linear Prgrammer Time: 25.366511583328247
+------------------- Expected CTTVD: 0.24999553542045402
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.24384375000000008
+CT Time: 69.97687101364136
+------------------- Expected RMTVD: 0.23118690266440076
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.22406249999999991
+RM Time: 0.666731595993042
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.12634375
+ED Time: 0.666731595993042
+
+
+Running experiment 67...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.29452371548981005
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.21746875000000007
+HTVD Time: 0.9875197410583496
+CT Mapping Generation Time: 41.615527629852295
+Linear Prgrammer Time: 25.78280472755432
+------------------- Expected CTTVD: 0.25543523532640156
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.11565624999999999
+CT Time: 68.93741750717163
+------------------- Expected RMTVD: 0.34000619966875717
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.253375
+RM Time: 0.6355481147766113
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.0993125
+ED Time: 0.6355481147766113
+
+
+Running experiment 68...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.3319543331916063
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.2771875
+HTVD Time: 0.9929637908935547
+CT Mapping Generation Time: 42.93771553039551
+Linear Prgrammer Time: 25.16500735282898
+------------------- Expected CTTVD: 0.23823895600358366
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09440625
+CT Time: 68.77723503112793
+------------------- Expected RMTVD: 0.31803483296509144
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.2725
+RM Time: 1.3789072036743164
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13212500000000002
+ED Time: 1.3789072036743164
+
+
+Running experiment 69...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.2435504058283665
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09399999999999999
+HTVD Time: 1.7407476902008057
+CT Mapping Generation Time: 41.67660427093506
+Linear Prgrammer Time: 24.901529788970947
+------------------- Expected CTTVD: 0.2554352353264016
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.11862499999999997
+CT Time: 67.32863140106201
+------------------- Expected RMTVD: 0.31916845692861284
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.27518750000000003
+RM Time: 1.4273464679718018
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.14109375000000005
+ED Time: 1.4273464679718018
+
+
+Running experiment 70...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.24062134556361947
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.10734375000000003
+HTVD Time: 1.6262354850769043
+CT Mapping Generation Time: 38.36411905288696
+Linear Prgrammer Time: 25.073286771774292
+------------------- Expected CTTVD: 0.24428248769084351
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.18996875000000005
+CT Time: 63.819655895233154
+------------------- Expected RMTVD: 0.3516539144162369
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.18424999999999997
+RM Time: 0.6164937019348145
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.14815624999999996
+ED Time: 0.6164937019348145
+
+
+Running experiment 71...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.2893238241899933
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.08796874999999997
+HTVD Time: 0.9632940292358398
+CT Mapping Generation Time: 42.127739667892456
+Linear Prgrammer Time: 24.247190237045288
+------------------- Expected CTTVD: 0.25590877110677995
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.12343749999999998
+CT Time: 66.75661134719849
+------------------- Expected RMTVD: 0.2396449771463421
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.1666562500000001
+RM Time: 0.6014111042022705
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.15190625000000002
+ED Time: 0.6014111042022705
+
+
+Running experiment 72...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.19791729913687878
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.08306250000000001
+HTVD Time: 1.0644264221191406
+CT Mapping Generation Time: 42.95621418952942
+Linear Prgrammer Time: 25.22757315635681
+------------------- Expected CTTVD: 0.2365541851245473
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.17681249999999998
+CT Time: 69.74547696113586
+------------------- Expected RMTVD: 0.19830199659542064
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.10731249999999999
+RM Time: 0.6421585083007812
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.116875
+ED Time: 0.6421585083007812
+
+
+Running experiment 73...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.2216215023523417
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.08749999999999997
+HTVD Time: 0.9525563716888428
+CT Mapping Generation Time: 41.646902084350586
+Linear Prgrammer Time: 25.961454391479492
+------------------- Expected CTTVD: 0.25777674030730463
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.16734375
+CT Time: 69.07443022727966
+------------------- Expected RMTVD: 0.2382188735491282
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.11540624999999999
+RM Time: 0.7647907733917236
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.16968750000000002
+ED Time: 0.7647907733917236
+
+
+Running experiment 74...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.17684077150629393
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.11328125000000001
+HTVD Time: 0.9525470733642578
+CT Mapping Generation Time: 45.18975520133972
+Linear Prgrammer Time: 24.876322507858276
+------------------- Expected CTTVD: 0.25410953547065607
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.12690625
+CT Time: 71.5761125087738
+------------------- Expected RMTVD: 0.35782622441500983
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.17871875
+RM Time: 0.6674458980560303
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13731249999999995
+ED Time: 0.6674458980560303
+
+
+Running experiment 75...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.29908998542426163
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.17928125
+HTVD Time: 0.9330570697784424
+CT Mapping Generation Time: 45.105077028274536
+Linear Prgrammer Time: 25.0338134765625
+------------------- Expected CTTVD: 0.23891972697579278
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.1915
+CT Time: 71.36099195480347
+------------------- Expected RMTVD: 0.30376429523698717
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.23996874999999995
+RM Time: 0.6213905811309814
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.10421875000000003
+ED Time: 0.6213905811309814
+
+
+Running experiment 76...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.2624396654507049
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09575000000000002
+HTVD Time: 0.9473154544830322
+CT Mapping Generation Time: 38.59879279136658
+Linear Prgrammer Time: 24.973665952682495
+------------------- Expected CTTVD: 0.23639148405906635
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.11706249999999999
+CT Time: 64.2629234790802
+------------------- Expected RMTVD: 0.3013310204439241
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.12659374999999998
+RM Time: 1.455862283706665
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.11828125000000002
+ED Time: 1.455862283706665
+
+
+Running experiment 77...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.21319472498775188
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09315625000000001
+HTVD Time: 1.6639583110809326
+CT Mapping Generation Time: 39.80178213119507
+Linear Prgrammer Time: 24.879474878311157
+------------------- Expected CTTVD: 0.24950615158402625
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.15131250000000002
+CT Time: 65.45066952705383
+------------------- Expected RMTVD: 0.2546192170979282
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.11040625000000004
+RM Time: 0.6479415893554688
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.14874999999999997
+ED Time: 0.6479415893554688
+
+
+Running experiment 78...
+Chosen backend: ibmq_mumbai
+------------------- Expected HTVD: 0.17766609248977755
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.06849999999999999
+HTVD Time: 1.7666220664978027
+CT Mapping Generation Time: 47.656126499176025
+Linear Prgrammer Time: 25.797655820846558
+------------------- Expected CTTVD: 0.2554352353264016
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.104625
+CT Time: 73.97676086425781
+------------------- Expected RMTVD: 0.30905284120476917
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.12328125000000001
+RM Time: 0.6077635288238525
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.11362499999999998
+ED Time: 0.6077635288238525
+
+
+Running experiment 79...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.22387830922687244
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.1065625
+HTVD Time: 0.9539234638214111
+CT Mapping Generation Time: 42.14942383766174
+Linear Prgrammer Time: 25.702349424362183
+------------------- Expected CTTVD: 0.25984125292149
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09771875000000001
+CT Time: 68.55824542045593
+------------------- Expected RMTVD: 0.37814096602194014
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.12290625
+RM Time: 0.6296474933624268
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.11331249999999997
+ED Time: 0.6296474933624268
+
+
+Running experiment 80...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.2680665517225333
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.1255625
+HTVD Time: 0.9797241687774658
+CT Mapping Generation Time: 43.75484108924866
+Linear Prgrammer Time: 24.751999139785767
+------------------- Expected CTTVD: 0.2554352353264016
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.11040625000000001
+CT Time: 69.26508808135986
+------------------- Expected RMTVD: 0.30368963824348866
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.168875
+RM Time: 0.6574747562408447
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.14315624999999993
+ED Time: 0.6574747562408447
+
+
+Running experiment 81...
+Chosen backend: ibmq_kolkata
+------------------- Expected HTVD: 0.25365608688350666
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09459374999999999
+HTVD Time: 0.9294073581695557
+CT Mapping Generation Time: 44.97997069358826
+CT Mapping Generation Time: 43.48995494842529
+Linear Prgrammer Time: 24.782591342926025
+------------------- Expected CTTVD: 0.2579895876796656
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09581250000000004
+CT Time: 138.44047236442566
+------------------- Expected RMTVD: 0.3028738813213532
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.22078125000000007
+RM Time: 0.6071219444274902
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.14225000000000002
+ED Time: 0.6071219444274902
+
+
+Running experiment 82...
+Chosen backend: ibmq_mumbai
+------------------- Expected HTVD: 0.21738955218866823
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.08356249999999998
+HTVD Time: 0.8952596187591553
+CT Mapping Generation Time: 46.228315591812134
+Linear Prgrammer Time: 24.788323879241943
+------------------- Expected CTTVD: 0.2554352353264016
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.22621875
+CT Time: 71.52161622047424
+------------------- Expected RMTVD: 0.3079849405268327
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.12281249999999996
+RM Time: 0.5726675987243652
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.11140624999999998
+ED Time: 0.5726675987243652
+
+
+Running experiment 83...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.37592299350336233
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.1875625
+HTVD Time: 0.9135587215423584
+CT Mapping Generation Time: 44.54695916175842
+Linear Prgrammer Time: 25.24476432800293
+------------------- Expected CTTVD: 0.2399748406578712
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.19021875
+CT Time: 71.27853202819824
+------------------- Expected RMTVD: 0.351783236765776
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.24365624999999996
+RM Time: 0.6340031623840332
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13681249999999998
+ED Time: 0.6340031623840332
+
+
+Running experiment 84...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.2519503110985701
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.10475
+HTVD Time: 0.9661998748779297
+CT Mapping Generation Time: 45.530274868011475
+Linear Prgrammer Time: 24.84795641899109
+------------------- Expected CTTVD: 0.25337502089780195
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.12621875
+CT Time: 71.9323000907898
+------------------- Expected RMTVD: 0.3516539144162369
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.19506250000000006
+RM Time: 0.6274926662445068
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.10968750000000001
+ED Time: 0.6274926662445068
+
+
+Running experiment 85...
+Chosen backend: ibmq_mumbai
+------------------- Expected HTVD: 0.18069184165473356
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.06949999999999998
+HTVD Time: 0.8786153793334961
+CT Mapping Generation Time: 42.51419234275818
+Linear Prgrammer Time: 24.68743872642517
+------------------- Expected CTTVD: 0.2554352353264016
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.17062499999999997
+CT Time: 68.56741762161255
+------------------- Expected RMTVD: 0.36656966062024127
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.25025000000000003
+RM Time: 0.5442543029785156
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.10740625000000002
+ED Time: 0.5442543029785156
+
+
+Running experiment 86...
+Chosen backend: ibmq_mumbai
+------------------- Expected HTVD: 0.2283163715547093
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.090125
+HTVD Time: 0.8469431400299072
+CT Mapping Generation Time: 39.05785536766052
+CT Mapping Generation Time: 44.61769413948059
+Linear Prgrammer Time: 24.603327751159668
+------------------- Expected CTTVD: 0.24950735015520872
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.10490625000000002
+CT Time: 133.51012253761292
+------------------- Expected RMTVD: 0.256259312678919
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.11259375000000002
+RM Time: 0.540186882019043
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.11753124999999999
+ED Time: 0.540186882019043
+
+
+Running experiment 87...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.2108465009343547
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.08371874999999997
+HTVD Time: 0.9681448936462402
+CT Mapping Generation Time: 48.021735191345215
+Linear Prgrammer Time: 26.002978563308716
+------------------- Expected CTTVD: 0.25543523532640167
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.07459375000000001
+CT Time: 74.68958330154419
+------------------- Expected RMTVD: 0.27508692355988223
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.27312500000000006
+RM Time: 0.6685326099395752
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.1424375
+ED Time: 0.6685326099395752
+
+
+Running experiment 88...
+Chosen backend: ibmq_mumbai
+------------------- Expected HTVD: 0.17989084537394975
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.08884375000000004
+HTVD Time: 0.8830924034118652
+CT Mapping Generation Time: 40.3411431312561
+Linear Prgrammer Time: 25.0360164642334
+------------------- Expected CTTVD: 0.2554352353264016
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09253125000000002
+CT Time: 66.66715335845947
+------------------- Expected RMTVD: 0.2713769800231271
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.13671875000000003
+RM Time: 0.551013708114624
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.17821874999999998
+ED Time: 0.551013708114624
+
+
+Running experiment 89...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.2519503110985701
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.10718749999999999
+HTVD Time: 0.9803433418273926
+CT Mapping Generation Time: 42.54388976097107
+Linear Prgrammer Time: 24.55176019668579
+------------------- Expected CTTVD: 0.23891972697579278
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.19440624999999997
+CT Time: 67.46765780448914
+------------------- Expected RMTVD: 0.28166114549774035
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.13381249999999997
+RM Time: 0.616358757019043
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13862500000000003
+ED Time: 0.616358757019043
+
+
+Running experiment 90...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.24015363693765246
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.15937499999999996
+HTVD Time: 1.7567377090454102
+CT Mapping Generation Time: 40.33791780471802
+Linear Prgrammer Time: 24.808133125305176
+------------------- Expected CTTVD: 0.25777674030730463
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.12671875000000002
+CT Time: 65.80628705024719
+------------------- Expected RMTVD: 0.31628218054257073
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.12140625000000002
+RM Time: 0.6311557292938232
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.17396874999999998
+ED Time: 0.6311557292938232
+
+
+Running experiment 91...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.2216215023523417
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.08562500000000002
+HTVD Time: 1.6851215362548828
+CT Mapping Generation Time: 45.13962459564209
+Linear Prgrammer Time: 25.06714701652527
+------------------- Expected CTTVD: 0.25073007511847245
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.11246875000000003
+CT Time: 70.90716457366943
+------------------- Expected RMTVD: 0.37934814133115696
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.22915625
+RM Time: 0.6495890617370605
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.19821875
+ED Time: 0.6495890617370605
+
+
+Running experiment 92...
+Chosen backend: ibmq_mumbai
+------------------- Expected HTVD: 0.17766609248977755
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.06971875
+HTVD Time: 0.8900508880615234
+CT Mapping Generation Time: 40.94975805282593
+Linear Prgrammer Time: 25.431211233139038
+------------------- Expected CTTVD: 0.23698680292518284
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.10350000000000001
+CT Time: 66.99088096618652
+------------------- Expected RMTVD: 0.21300092760670128
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.10315624999999998
+RM Time: 0.608745813369751
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.15600000000000003
+ED Time: 0.608745813369751
+
+
+Running experiment 93...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.22989089248578382
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.10475000000000002
+HTVD Time: 0.9829494953155518
+CT Mapping Generation Time: 40.6644070148468
+Linear Prgrammer Time: 25.453893184661865
+------------------- Expected CTTVD: 0.23823895600358364
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.104
+CT Time: 67.66041016578674
+------------------- Expected RMTVD: 0.22471951903371437
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.08253125000000001
+RM Time: 0.6080257892608643
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13559374999999996
+ED Time: 0.6080257892608643
+
+
+Running experiment 94...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.2822124892628189
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.1293125
+HTVD Time: 1.0134265422821045
+CT Mapping Generation Time: 42.032146692276
+Linear Prgrammer Time: 25.40791630744934
+------------------- Expected CTTVD: 0.24535244413767548
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.17268750000000008
+CT Time: 68.17144179344177
+------------------- Expected RMTVD: 0.3326658075186591
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.17553125
+RM Time: 1.4747226238250732
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.1540625
+ED Time: 1.4747226238250732
+
+
+Running experiment 95...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.12826806377637467
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.08324999999999998
+HTVD Time: 0.9550023078918457
+CT Mapping Generation Time: 40.57380723953247
+Linear Prgrammer Time: 25.01589012145996
+------------------- Expected CTTVD: 0.2379955136527804
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.14040625
+CT Time: 66.34178519248962
+------------------- Expected RMTVD: 0.2186112522453314
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.12450000000000001
+RM Time: 1.4635729789733887
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13196875000000002
+ED Time: 1.4635729789733887
+
+
+Running experiment 96...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.21907687687951974
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09146874999999997
+HTVD Time: 1.7021808624267578
+CT Mapping Generation Time: 44.50203037261963
+Linear Prgrammer Time: 24.794028282165527
+------------------- Expected CTTVD: 0.23823895600358364
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.12478125000000001
+CT Time: 70.04748058319092
+------------------- Expected RMTVD: 0.22667814690546223
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.09728125000000001
+RM Time: 1.4816060066223145
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.12437500000000001
+ED Time: 1.4816060066223145
+
+
+Running experiment 97...
+Chosen backend: ibm_cairo
+------------------- Expected HTVD: 0.3161517328568251
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.2145000000000001
+HTVD Time: 0.9534754753112793
+CT Mapping Generation Time: 38.18513751029968
+Linear Prgrammer Time: 25.06038212776184
+------------------- Expected CTTVD: 0.23891972697579278
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.18509374999999997
+CT Time: 63.68421006202698
+------------------- Expected RMTVD: 0.3118992656824994
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.12099999999999998
+RM Time: 0.602081298828125
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.12459374999999999
+ED Time: 0.602081298828125
+
+
+Running experiment 98...
+Chosen backend: ibm_algiers
+------------------- Expected HTVD: 0.24198448510444753
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.09771875000000001
+HTVD Time: 0.982356071472168
+CT Mapping Generation Time: 42.62984347343445
+Linear Prgrammer Time: 25.33789849281311
+------------------- Expected CTTVD: 0.24501192477115416
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.07815624999999995
+CT Time: 68.69442987442017
+------------------- Expected RMTVD: 0.18071224760804264
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.09690625000000003
+RM Time: 0.7499785423278809
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.18587500000000007
+ED Time: 0.7499785423278809
+
+
+Running experiment 99...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.2216215023523417
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.08371875000000002
+HTVD Time: 0.9693472385406494
+CT Mapping Generation Time: 40.75755572319031
+Linear Prgrammer Time: 25.45101761817932
+------------------- Expected CTTVD: 0.25543523532640144
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.1293125
+CT Time: 66.91343712806702
+------------------- Expected RMTVD: 0.31665162782576095
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.12587499999999996
+RM Time: 0.5967240333557129
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.15965625
+ED Time: 0.5967240333557129
+
+
+Running experiment 100...
+Chosen backend: ibm_hanoi
+------------------- Expected HTVD: 0.22989089248578382
+>>>>>>>>>>>>>>>>>>>   Real   HTVD: 0.10434374999999997
+HTVD Time: 1.0006434917449951
+CT Mapping Generation Time: 41.710657835006714
+Linear Prgrammer Time: 25.509517192840576
+------------------- Expected CTTVD: 0.24186384919885498
+>>>>>>>>>>>>>>>>>>>   Real   CTTVD: 0.09428125000000001
+CT Time: 68.77491855621338
+------------------- Expected RMTVD: 0.21996127155846384
+>>>>>>>>>>>>>>>>>>>   Real   RMTVD: 0.09156249999999996
+RM Time: 0.6440582275390625
+>>>>>>>>>>>>>>>>>>>   Real   EDTVD: 0.13274999999999995
+ED Time: 0.6440582275390625
+
+
